@@ -81,12 +81,10 @@ Built and deployed an interactive dashboard for exploring delivery delays in a h
 
 I'm building a Python ETL pipeline to collect Dota 2 match details and player match histories from OpenDota. The goal is to turn API responses into structured match and player records in PostgreSQL, then use SQL to analyze hero performance and player results across matches.
 
-- Implemented single-match extraction and player match-history requests with a 15-second timeout and HTTP status checks.
-- Displayed match duration in minutes and seconds, player names, hero IDs, and kills, deaths, and assists, grouped by Radiant and Dire team.
-- Added player match history with a default limit of 20 matches, including each match ID, localized hero name, and result from the player's perspective.
-- Calculated overall win rate and per-hero match counts, wins, and win rates from the returned matches.
-- Refactored player history into reusable functions for API requests, result calculation, and console output.
-- Next steps are to structure match and player records, load them into PostgreSQL with duplicate prevention, and analyze hero and player performance with SQL.
+- Fetches single-match details and displays Radiant and Dire rosters with hero IDs and kills, deaths, and assists.
+- Requests up to 100 matches for a player and prints each result with the hero's localized name.
+- Reports overall win rate and per-hero match counts, wins, and win rates. A rolling seven-day summary shows the same metrics for recent matches in the returned history.
+- Split the player report into a main entry point and separate modules for API requests, analytics, and console output.
 
 ### 03 / Hubas — NASA Space Apps Challenge 2026
 
@@ -129,8 +127,6 @@ Hubas is a team-built application for exploring soil moisture, dam conditions, a
 ## Current Focus
 
 **Dota 2 Match Analytics ETL Pipeline, in progress:**
-
-The Python scripts now retrieve individual matches and player match histories, display team statistics, and summarize overall and per-hero win rates for the matches returned. I'm building toward this workflow:
 
 ```text
 OpenDota REST API
