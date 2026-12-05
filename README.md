@@ -75,16 +75,15 @@ Built and deployed an interactive dashboard for exploring delivery delays in a h
 
 ### 02 / Dota 2 Match Analytics ETL Pipeline
 
-**In progress · Python · Requests · OpenDota REST API**
+**In progress · Python · OpenDota REST API · FastAPI · React · Vite**
 
 [**Repository**](https://github.com/Jbpm3/dota2-match-analytics-etl-pipeline)
 
-I'm building a Python ETL pipeline to collect Dota 2 match details and player match histories from OpenDota. The goal is to turn API responses into structured match and player records in PostgreSQL, then use SQL to analyze hero performance and player results across matches.
+I'm building a Dota 2 analytics pipeline around OpenDota match and player data. The project now includes a console report, a FastAPI player summary endpoint, and a React dashboard.
 
-- Fetches single-match details and displays Radiant and Dire rosters with hero IDs and kills, deaths, and assists.
-- Requests up to 100 matches for a player and prints each result with the hero's localized name.
-- Reports overall win rate and per-hero match counts, wins, and win rates. A rolling seven-day summary shows the same metrics for recent matches in the returned history.
-- Split the player report into a main entry point and separate modules for API requests, analytics, and console output.
+- Added date-filtered pagination to the console report so it can pull multiple pages of weekly match history.
+- Ranked the week's heroes by win rate, then wins, with a minimum of three matches per hero.
+- Built a JSON endpoint for recent and weekly match counts and win rates, plus the top eligible weekly hero. The dashboard displays counts and win rates for a sample account.
 
 ### 03 / Hubas — NASA Space Apps Challenge 2026
 
@@ -135,7 +134,7 @@ OpenDota REST API
     -> SQL analysis of hero and player performance
 ```
 
-The scripts currently print results to the console. Structured records, PostgreSQL loading, duplicate prevention, and SQL analysis are planned.
+The console report and local dashboard use live OpenDota data. Structured records, PostgreSQL loading, duplicate prevention, and SQL analysis are planned.
 
 **Olist analytics workflow — deployed:**
 
