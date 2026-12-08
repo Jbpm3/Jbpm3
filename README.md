@@ -75,7 +75,7 @@ Built and deployed an interactive dashboard for exploring delivery delays in a h
 
 ### 02 / Dota 2 Match Analytics ETL Pipeline
 
-**In progress · Python · OpenDota REST API · FastAPI · React · Vite**
+**In progress · Python · OpenDota REST API · FastAPI · React · TypeScript · Vite**
 
 [**Repository**](https://github.com/Jbpm3/dota2-match-analytics-etl-pipeline)
 
@@ -83,7 +83,7 @@ I'm building a Dota 2 analytics pipeline around OpenDota match and player data. 
 
 - Added date-filtered pagination to the console report so it can pull multiple pages of weekly match history.
 - Ranked the week's heroes by win rate, then wins, with a minimum of three matches per hero.
-- Built a JSON endpoint for recent and weekly match counts and win rates, plus the top eligible weekly hero. The dashboard displays counts and win rates for a sample account.
+- Built a JSON endpoint for recent and weekly match counts and win rates, plus the top eligible weekly hero. The React and TypeScript dashboard lets you search by Dota 2 account ID and displays match counts and win rates for the recent and weekly samples.
 
 ### 03 / Hubas — NASA Space Apps Challenge 2026
 
