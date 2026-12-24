@@ -28,18 +28,21 @@ Building practical data projects with an emphasis on **data quality, reproducibl
 **Python and data workflows**
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
 ![pandas](https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white)
 ![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
 ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
 ![SQLAlchemy](https://img.shields.io/badge/SQLAlchemy-D71F00?style=flat-square&logo=python&logoColor=white)
 
 - Built a Python/pandas and SQLAlchemy workflow for SQL extraction, automated validation checks, and CSV exports; deployed the resulting analytics dashboard with Streamlit.
-- Continuing to strengthen independent Python skills; exposure to h5py, Shapely, satellite-data tooling, and automated checks through AI-assisted team development.
+- Built Python ETL ingestion and FastAPI REST endpoints backed by PostgreSQL and Psycopg 3 for Dota 2 match analytics.
+- Exposure to h5py, Shapely, satellite-data tooling, and automated checks through AI-assisted team development.
 
 **Software and development tools**
 
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=111827)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=111827)
 ![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
@@ -75,15 +78,15 @@ Built and deployed an interactive dashboard for exploring delivery delays in a h
 
 ### 02 / Dota 2 Match Analytics ETL Pipeline
 
-**In progress · Python · OpenDota REST API · FastAPI · React · TypeScript · Vite**
+**In progress · Python · PostgreSQL · SQL · Psycopg 3 · FastAPI · React · TypeScript · Vite**
 
-[**Repository**](https://github.com/Jbpm3/dota2-match-analytics-etl-pipeline)
+[**Repository**](https://github.com/Jbpm3/dota2-match-analytics-etl-pipeline) · [**SQL analyses**](https://github.com/Jbpm3/dota2-match-analytics-etl-pipeline/tree/main/sql)
 
-I'm building a Dota 2 analytics pipeline around OpenDota match and player data. The project now includes a console report, a FastAPI player summary endpoint, and a React dashboard.
+An end-to-end Dota 2 player analytics pipeline that extracts match history from the OpenDota API, loads deduplicated records into PostgreSQL, runs SQL performance queries, and serves a FastAPI backend and React TypeScript dashboard.
 
-- Added date-filtered pagination to the console report so it can pull multiple pages of weekly match history.
-- Ranked the week's heroes by win rate, then wins, with a minimum of three matches per hero.
-- Built a JSON endpoint for recent and weekly match counts and win rates, plus the top eligible weekly hero. The React and TypeScript dashboard lets you search by Dota 2 account ID and displays match counts and win rates for the recent and weekly samples.
+- Implemented paginated OpenDota match ingestion (100 records per batch) and idempotent PostgreSQL loading into `player_matches` with a `(account_id, match_id)` composite primary key and `ON CONFLICT DO NOTHING`.
+- Wrote PostgreSQL analytics queries (`player_performance.sql`, `daily_performance.sql`, `weekly_performance.sql`) using CTEs, `DATE_TRUNC`, and team-aware Radiant and Dire win/loss logic.
+- Built FastAPI routes for player summary metrics and PostgreSQL-backed hero performance, plus a React and TypeScript dashboard styled with a custom dark token system, unified topbar account search, semantic win-rate cards, and a weekly best-hero highlight.
 
 ### 03 / Hubas — NASA Space Apps Challenge 2026
 
@@ -125,16 +128,17 @@ Hubas is a team-built application for exploring soil moisture, dam conditions, a
 
 ## Current Focus
 
-**Dota 2 Match Analytics ETL Pipeline, in progress:**
+**Dota 2 Match Analytics ETL Pipeline, active development:**
 
 ```text
 OpenDota REST API
-    -> Python extraction and transformation
-    -> PostgreSQL loading with duplicate prevention
-    -> SQL analysis of hero and player performance
+    -> Python paginated extraction
+    -> PostgreSQL loading with ON CONFLICT DO NOTHING
+    -> SQL hero, daily, and weekly analytics
+    -> FastAPI REST API + React TypeScript dashboard
 ```
 
-The console report and local dashboard use live OpenDota data. Structured records, PostgreSQL loading, duplicate prevention, and SQL analysis are planned.
+PostgreSQL storage, duplicate prevention, SQL performance queries, FastAPI routes, and the Phase 1 React dashboard are implemented. Next milestones unify all dashboard views on PostgreSQL with on-demand sync, weekly win-rate trend charts, weekly top-hero rankings, and SQL window-function insights.
 
 **Olist analytics workflow — deployed:**
 
