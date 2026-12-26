@@ -58,7 +58,7 @@ Git · GitHub · GitHub Actions · pgAdmin · VS Code · Postman · Shortcut · 
 
 **Deployed full-stack app · Python · PostgreSQL · Psycopg 3 · FastAPI · React · TypeScript · Vite · Vercel**
 
-[**Live application**](https://roshanpit.vercel.app/) · [**Demo account**](https://roshanpit.vercel.app/?account=909467283) · [**Repository**](https://github.com/Jbpm3/dota2-match-analytics-etl-pipeline) · [**SQL analyses**](https://github.com/Jbpm3/dota2-match-analytics-etl-pipeline/tree/main/sql)
+[**Live application**](https://roshanpit.vercel.app/) · [**Demo account**](https://roshanpit.vercel.app/?account=909467283) · [**Repository**](https://github.com/Jbpm3/roshanpit) · [**SQL analyses**](https://github.com/Jbpm3/roshanpit/tree/main/sql)
 
 An end-to-end Dota 2 player analytics pipeline and web application that extracts match history from the OpenDota API, loads deduplicated records into PostgreSQL, computes SQL behavioral insights, and serves a typed FastAPI backend and React TypeScript interface on one Vercel domain.
 
