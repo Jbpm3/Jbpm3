@@ -54,17 +54,18 @@ Git · GitHub · GitHub Actions · pgAdmin · VS Code · Postman · Shortcut · 
 
 ## Featured Projects
 
-### 01 / Dota 2 Match Analytics ETL Pipeline
+### 01 / Roshan Pit (Dota 2 Match Analytics ETL Pipeline)
 
-**Active build · Python · PostgreSQL · Psycopg 3 · FastAPI · React · TypeScript · Vite**
+**Deployed full-stack app · Python · PostgreSQL · Psycopg 3 · FastAPI · React · TypeScript · Vite · Vercel**
 
-[**Repository**](https://github.com/Jbpm3/dota2-match-analytics-etl-pipeline) · [**SQL analyses**](https://github.com/Jbpm3/dota2-match-analytics-etl-pipeline/tree/main/sql)
+[**Live application**](https://roshanpit.vercel.app/) · [**Demo account**](https://roshanpit.vercel.app/?account=909467283) · [**Repository**](https://github.com/Jbpm3/dota2-match-analytics-etl-pipeline) · [**SQL analyses**](https://github.com/Jbpm3/dota2-match-analytics-etl-pipeline/tree/main/sql)
 
-An end-to-end player analytics pipeline and web application that extracts match history from the OpenDota API, loads deduplicated records into PostgreSQL, computes SQL behavioral insights, and serves a typed FastAPI backend and React TypeScript interface.
+An end-to-end Dota 2 player analytics pipeline and web application that extracts match history from the OpenDota API, loads deduplicated records into PostgreSQL, computes SQL behavioral insights, and serves a typed FastAPI backend and React TypeScript interface on one Vercel domain.
 
-- Built paginated OpenDota ingestion (100 matches/batch), idempotent `ON CONFLICT DO UPDATE` PostgreSQL upserts with `(account_id, match_id)` keys, and per-account concurrency locks to prevent duplicate sync races.
-- Wrote PostgreSQL analytics queries powering daily/weekly win-rate trends, multi-metric hero rankings (win rate, matches, net wins, KDA, kills, deaths, recency), and behavioral splits (time-of-day, game pace, hero pool traps).
-- Built a custom React + TypeScript interface featuring Steam profile/name search, Valve `rank_tier` medal brackets, URL-synced **Overview** and **Heroes** tabs, runtime API boundary guards, and WCAG AA accessibility polish.
+- Built paginated OpenDota ingestion (100 matches/batch with retry/backoff), idempotent `ON CONFLICT DO UPDATE` PostgreSQL upserts using `(account_id, match_id)` keys, atomic `RETURNING (xmax = 0)` insert counting, and per-account sync locks.
+- Wrote parameterized PostgreSQL analytics across 10 FastAPI endpoints, covering daily/weekly `DATE_TRUNC` trends, 7-metric hero rankings, paginated match filtering, and full-history `LAG()` streak and timezone-aware behavioral breakdowns.
+- Built a zero-library React 19 + TypeScript UI with a search-first landing page, Steam name/Friend ID/Steam64 lookup, Valve `rank_tier` medal brackets, URL-synced **Overview**, **Heroes**, **Matches**, and **Insights** tabs, and 50 passing `pytest` tests in GitHub Actions CI.
+- Deployed frontend and FastAPI together with Vercel Services and Neon PostgreSQL, using a `LifoQueue` connection pool with a 240-second idle TTL for serverless scale-to-zero resilience.
 
 ### 02 / Olist — E-Commerce Shipment Delay Analysis
 
@@ -115,16 +116,16 @@ Hubas is a team-built web application for exploring soil moisture, dam condition
 **1. Expanding into AI Engineering on top of Data & Backend Systems:**
 - Designing clean data pipelines, structured FastAPI APIs, evaluation/verification gates, and Postgres-backed retrieval and analytics workflows for AI applications.
 
-**2. Dota 2 Match Analytics ETL Pipeline (Phase 4 in progress):**
+**2. Roshan Pit (live on Vercel + Neon PostgreSQL):**
 
 ```text
 OpenDota REST API (search, profiles, matches, hero constants)
     -> Python paginated extraction + per-account sync locks
-    -> PostgreSQL upsert warehouse + SQL CTE/window analytics
-    -> FastAPI REST API + React TypeScript dashboard (Overview & Heroes live)
+    -> Neon PostgreSQL upsert warehouse + SQL CTE/window analytics
+    -> FastAPI REST API (10 routes) + React TypeScript UI (4 tabs live)
 ```
 
-Next milestones: **Matches** and **Insights** tabs, automated `pytest` + GitHub Actions CI, and production deployment.
+Live at [roshanpit.vercel.app](https://roshanpit.vercel.app/) with automated `pytest`, TypeScript, `oxlint`, and Vite build checks in GitHub Actions CI.
 
 ---
 
