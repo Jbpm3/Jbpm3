@@ -8,6 +8,7 @@ CS student at the University of San Carlos building reliable data pipelines, Fas
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/josh-bernard-magsipoc-12b78a2b1)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Jbpm3)
+[![Portfolio]([https://github.com/Jbpm3](https://www.jbpm.dev/))
 
 </div>
 
