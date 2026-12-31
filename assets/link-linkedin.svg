@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="272" height="72" viewBox="0 0 272 72" role="img" aria-label="LinkedIn — Josh Bernard Magsipoc">
+  <defs>
+    <linearGradient id="ll2-bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#27221c"/>
+      <stop offset="100%" stop-color="#1e1a16"/>
+    </linearGradient>
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
+      .mono { font-family: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace; }
+    </style>
+  </defs>
+  <rect x="1" y="1" width="270" height="70" rx="18" fill="url(#ll2-bg)" stroke="#443c33" stroke-width="1.2"/>
+  <path d="M 20 2.2 H 252" stroke="#756858" stroke-opacity="0.32" stroke-width="1" stroke-linecap="round"/>
+
+  <g transform="translate(20, 17)" fill="none" stroke="#d1c5af" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="1.2" y="1.2" width="13.6" height="13.6" rx="2.8"/>
+    <path d="M5 7.4v4"/>
+    <circle cx="5" cy="5" r="0.6" fill="#d1c5af"/>
+    <path d="M8.2 11.4V7.4"/>
+    <path d="M11.4 11.4V9a1.6 1.6 0 0 0-3.2 0"/>
+  </g>
+  <text x="45" y="30" class="sans" font-size="15.5" font-weight="600" fill="#f4f0ea" letter-spacing="-0.2">linkedin</text>
+  <text x="20" y="54" class="mono" font-size="12" fill="#b4aa97">josh-bernard-magsipoc</text>
+
+  <g transform="translate(238, 17)" fill="none" stroke="#b4aa97" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M3 13 13 3"/>
+    <path d="M5 3h8v8"/>
+  </g>
+</svg>

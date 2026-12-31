@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="184" viewBox="0 0 840 184" role="img" aria-label="GitHub Stats and Tools: 230 contributions, 14 public repos, joined Nov 2021. Top languages: TypeScript 64%, Python 19%, Java 10%, PHP and JS 7%.">
+  <defs>
+    <linearGradient id="st2-card" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#221e19"/>
+      <stop offset="100%" stop-color="#191613"/>
+    </linearGradient>
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
+      .mono { font-family: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace; }
+    </style>
+  </defs>
+
+  <!-- Left Card: STATS -->
+  <rect x="1" y="1" width="410" height="182" rx="20" fill="url(#st2-card)" stroke="#3d362e" stroke-width="1.2"/>
+  <path d="M 22 2.2 H 390" stroke="#6d6153" stroke-opacity="0.34" stroke-width="1" stroke-linecap="round"/>
+
+  <line x1="22" y1="26" x2="174" y2="26" stroke="#3c352d" stroke-width="1"/>
+  <text x="206" y="30" class="mono" font-size="11.5" font-weight="600" fill="#c7baa3" text-anchor="middle" letter-spacing="1.2">stats</text>
+  <line x1="238" y1="26" x2="390" y2="26" stroke="#3c352d" stroke-width="1"/>
+
+  <!-- 3-Column Metrics Grid -->
+  <rect x="22" y="42" width="368" height="58" rx="12" fill="#27221c" stroke="#3e372f" stroke-width="1"/>
+  <line x1="145" y1="42" x2="145" y2="100" stroke="#3e372f" stroke-width="1"/>
+  <line x1="268" y1="42" x2="268" y2="100" stroke="#3e372f" stroke-width="1"/>
+
+  <text x="36" y="61" class="mono" font-size="11" fill="#b4aa97">contributions</text>
+  <text x="36" y="86" class="sans" font-size="19" font-weight="600" fill="#fa8072">230</text>
+
+  <text x="159" y="61" class="mono" font-size="11" fill="#b4aa97">public repos</text>
+  <text x="159" y="86" class="sans" font-size="19" font-weight="600" fill="#f4f0ea">14</text>
+
+  <text x="282" y="61" class="mono" font-size="11" fill="#b4aa97">joined</text>
+  <text x="282" y="86" class="sans" font-size="17" font-weight="600" fill="#f4f0ea">nov 2021</text>
+
+  <!-- Segmented Warm Language Bar -->
+  <rect x="22" y="118" width="232" height="9" rx="4.5" fill="#fa8072"/>
+  <rect x="258" y="118" width="68" height="9" rx="4.5" fill="#e9e2d3"/>
+  <rect x="330" y="118" width="34" height="9" rx="4.5" fill="#c98c7a"/>
+  <rect x="368" y="118" width="22" height="9" rx="4.5" fill="#8b7f6e"/>
+
+  <!-- Compact Legend -->
+  <circle cx="28" cy="147" r="4" fill="#fa8072"/>
+  <text x="38" y="151" class="mono" font-size="11.5" fill="#e9e2d3">ts 64%</text>
+
+  <circle cx="114" cy="147" r="4" fill="#e9e2d3"/>
+  <text x="124" y="151" class="mono" font-size="11.5" fill="#e9e2d3">py 19%</text>
+
+  <circle cx="204" cy="147" r="4" fill="#c98c7a"/>
+  <text x="214" y="151" class="mono" font-size="11.5" fill="#d1c5af">java 10%</text>
+
+  <circle cx="304" cy="147" r="4" fill="#8b7f6e"/>
+  <text x="314" y="151" class="mono" font-size="11.5" fill="#b4aa97">php/js 7%</text>
+
+  <!-- Right Card: TOOLS -->
+  <rect x="429" y="1" width="410" height="182" rx="20" fill="url(#st2-card)" stroke="#3d362e" stroke-width="1.2"/>
+  <path d="M 450 2.2 H 818" stroke="#6d6153" stroke-opacity="0.34" stroke-width="1" stroke-linecap="round"/>
+
+  <line x1="450" y1="26" x2="602" y2="26" stroke="#3c352d" stroke-width="1"/>
+  <text x="634" y="30" class="mono" font-size="11.5" font-weight="600" fill="#c7baa3" text-anchor="middle" letter-spacing="1.2">tools</text>
+  <line x1="666" y1="26" x2="818" y2="26" stroke="#3c352d" stroke-width="1"/>
+
+  <!-- 4 Ultra-Clean Aligned Rows -->
+  <text x="454" y="61" class="mono" font-size="12" fill="#fa8072">web</text>
+  <text x="540" y="61" class="sans" font-size="13.5" font-weight="500" fill="#f4f0ea">React, TypeScript, Vite, Expo</text>
+  <line x1="454" y1="74" x2="814" y2="74" stroke="#342e27" stroke-width="1" stroke-dasharray="2 3"/>
+
+  <text x="454" y="95" class="mono" font-size="12" fill="#fa8072">backend</text>
+  <text x="540" y="95" class="sans" font-size="13.5" font-weight="500" fill="#f4f0ea">FastAPI, Node.js, REST, pytest</text>
+  <line x1="454" y1="108" x2="814" y2="108" stroke="#342e27" stroke-width="1" stroke-dasharray="2 3"/>
+
+  <text x="454" y="129" class="mono" font-size="12" fill="#fa8072">data</text>
+  <text x="540" y="129" class="sans" font-size="13.5" font-weight="500" fill="#f4f0ea">PostgreSQL, pandas, HDF5, Streamlit</text>
+  <line x1="454" y1="142" x2="814" y2="142" stroke="#342e27" stroke-width="1" stroke-dasharray="2 3"/>
+
+  <text x="454" y="163" class="mono" font-size="12" fill="#fa8072">infra</text>
+  <text x="540" y="163" class="sans" font-size="13.5" font-weight="500" fill="#f4f0ea">Vercel, Neon, GitHub Actions, Git</text>
+</svg>
